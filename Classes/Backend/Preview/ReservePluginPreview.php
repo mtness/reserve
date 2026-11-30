@@ -38,7 +38,7 @@ class ReservePluginPreview extends StandardContentPreviewRenderer
 
     public function renderPageModulePreviewContent(GridColumnItem $item): string
     {
-        $ttContentRecord = $item->getRecord();
+        $ttContentRecord = method_exists($item, 'getRow') ? $item->getRow() : $item->getRecord();
         if (!$this->isValidPlugin($ttContentRecord)) {
             return '';
         }

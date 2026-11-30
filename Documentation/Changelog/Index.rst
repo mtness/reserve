@@ -11,6 +11,7 @@ Version 4.4.0
 =============
 
 *   [FEATURE] Add compatibility for TYPO3 14.3 LTS, TYPO3 13.4 LTS is still supported
+*   [BUGFIX] Read raw tt_content row in plugin preview for TYPO3 14
 *   [!!!][TASK] FluidService and CancellationService do not use StandaloneView anymore. As the class was removed
     with TYPO3 14, FluidService::configureStandaloneViewForMailing() and CancellationService::getStandaloneView()
     have been removed. Use FluidService::createViewForMailing() or FluidService::renderMailTemplate() instead.
